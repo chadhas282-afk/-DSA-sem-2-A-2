@@ -1,0 +1,15 @@
+--- TASK 1: Dynamic Array ---
+  [Resize] Capacity 2 full. Doubling to 4...
+  [Resize] Capacity 4 full. Doubling to 8...
+  [Resize] Capacity 8 full. Doubling to 16...
+Full Array: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] (Size: 11, Capacity: 16)
+After 3 pops: [1, 2, 3, 4, 5, 6, 7, 8] (Size: 8, Capacity: 16)
+
+--- TASK 2 & 3: Linked Lists, Stack, Queue ---
+3 -> 2 -> 4 -> 5 -> 6
+
+--- TASK 4: Parentheses Checker ---
+'([])' balanced? -> True
+'([)]' balanced? -> False
+'(((' balanced? -> False
+'' balanced? -> True
